@@ -1,4 +1,7 @@
 # David J Brett
+
+[![Deploy to xmit](https://github.com/adamdjbrett/davidbrett.im/actions/workflows/xmit-deploy.yml/badge.svg?branch=main)](https://github.com/adamdjbrett/davidbrett.im/actions/workflows/xmit-deploy.yml)
+
 [![Netlify Status](https://api.netlify.com/api/v1/badges/b2b06263-1530-44e1-87a5-4625ca6e877c/deploy-status)](https://app.netlify.com/sites/davidbrettim/deploys)
 
 ## Version 3.0 for [David J. Brett](https://davidbrett.im)
@@ -90,3 +93,4 @@ You can add `image` in to page or blog article posts.
 
 The 11ty Project by [Adam DJ Brett](https://adamdjbrett.com)
 
+Thanks to [xmit.co](https://xmit.co) for hosting.
