@@ -67,7 +67,7 @@ export default async function(eleventyConfig) {
 			language: "en",
 			title: "David J. Brett",
 			subtitle: "A pastor serving in the Villages of Florida",
-			base: "https://www.davidbrett.im/",
+			base: "https://davidbrett.im/",
 			author: {
 				name: "David J. Brett"
 			}
